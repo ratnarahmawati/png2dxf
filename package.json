@@ -1,0 +1,10 @@
+{
+  "name": "png2dxf",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Trace high-contrast PNG line art into an R12 DXF locally.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "pngjs": "7.0.0" }
+}
